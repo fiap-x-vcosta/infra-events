@@ -26,7 +26,7 @@ Root module: [`terraform/`](terraform/). Pin Terraform: **1.16.1** (alinhado a [
 
 Filtros de atributo (`etapa`, `resultado`, `status`) ficam na subscription de cada consumidor — ver arquivos em [`docs/eventos/`](https://github.com/fiap-x-vcosta/docs/tree/main/eventos).
 
-`autenticacao-service`, `consultas-service` (`bff`) e `web` não publicam nem consomem estes tópicos. A SA de runtime de `processamento-service` é compartilhada por api e worker ([`infra-bootstrap`](https://github.com/fiap-x-vcosta/infra-bootstrap)).
+`autenticacao-service`, `bff-service` (`bff`) e `web` não publicam nem consomem estes tópicos. A SA de runtime de `processamento-service` é compartilhada por api e worker ([`infra-bootstrap`](https://github.com/fiap-x-vcosta/infra-bootstrap)).
 
 ## State (GCS)
 
